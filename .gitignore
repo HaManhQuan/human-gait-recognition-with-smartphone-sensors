@@ -1,7 +1,7 @@
 __pycache__/
 .idea/
 data/
-
+venv/
 ## Models and outputs
 *.h5
 *.v2
