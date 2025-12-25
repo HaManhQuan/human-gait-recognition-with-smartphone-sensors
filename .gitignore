@@ -9,3 +9,4 @@ venv/
 /logs/
 results/logs
 human-gait/
+results/
